@@ -1,0 +1,11 @@
+{
+    "title":"company",
+    "data":[
+        {
+            "id":1,
+            "name":"shobair cola",
+            "location":"berlin",
+            "phone":"+49655678"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "title" : "product",
+    "data":[
+        {
+            "id":1,
+            "name":"shobair doll",
+            "quantity":3,
+            "price":200
+        }
+    ]
+}
